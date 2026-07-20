@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.main{
+    min-width: 100vw;
+    min-height: 100vh;
+    background:#212121;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.end{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid;
+    margin-top: 40px;
+    width: 400px;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0px 10px #fff;
+    border-radius: 20px;
+    position: relative;
+    background: #212121;
+    transform-style: preserve-3d;
+    border: none;
+}
+.end::after{
+    position: absolute;
+    content: '';
+    top: -5px; 
+    left: -5px;
+    width: calc(100% + 10px); 
+    height: calc(100% + 10px);
+    background: conic-gradient(from 45deg, red, blue, green, yellow, orange, aqua, red);
+    /* Matches the curve of the main card */
+    border-radius: 23px; 
+    /* z-index: -2; */
+    /* Optional: Smooth rotation animation */
+    animation: spin 4s linear infinite;
+    transform: translateZ(-1px);
+
+}
+.btnm{
+    width: 40vh;
+    height: 40vh;
+    border-radius: 20px;
+    margin-top: 60px;
+    position: relative;
+    transform-style:preserve-3d ;
+    border: none;
+    box-shadow: 0px 0px 15px #fff;
+    cursor: pointer;
+    background: #212121;
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+}
+.btnm::after{
+    position: absolute;
+    content: '';
+    top: -5px; 
+    left: -5px;
+    width: calc(100% + 10px); 
+    height: calc(100% + 10px);
+    background: conic-gradient(from 45deg, red, blue, green, yellow, orange, aqua, red);
+    /* Matches the curve of the main card */
+    border-radius: 23px; 
+    /* z-index: -2; */
+    /* Optional: Smooth rotation animation */
+    animation: spin 4s linear infinite;
+    transform: translateZ(-1px);
+
+}
+.head{
+    margin-top: 30px;
+    font-size: 30px;
+    text-shadow: 0px 0px 8px ;
+    text-align: center;
+}
+#reset{
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    margin-top: 10px;
+    border: none;
+    box-shadow: 0px 0px 8px #fff;
+    cursor: pointer;
+    transition: 0.75s;
+    font-size: 20px;
+}
+#reset:hover{
+    background-color: rgb(0, 238, 255);
+    box-shadow: 0px 0px 15px #fff;
+    font-size: 22px;
+    transition: 0.75s;
+}
